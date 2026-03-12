@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIS Activity</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">
+            <img src="image/sic logo.jpg" alt="School Logo">
+            <h2>My School</h2>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#students">Students</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#settings">Settings</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main>
+        <header>
+            <h1>Student Information System</h1>
+            <div class="search-add">
+                <input type="text" id="searchInput" placeholder="Search student..." onkeyup="searchStudent()">
+                <button onclick="addStudent()">Add Student</button>
+            </div>
+        </header>
+            <!-- Student Table -->
+        <table id="studentTable">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Course</th>
+                    <th>Age</th>
+                    <th>Email</th>
+                    <th>Section</th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody id="studentBody">
+                <tr>
+                    <td>123456</td>
+                    <td>Fritz Ian Luke Medina</td>
+                    <td>BSIT</td>
+                    <td>20</td>
+                    <td>medinafi@sic.edu.ph</td>
+                    <td>A</td>
+                    <td>
+                        <button onclick="editStudent(this)">Edit</button>
+                        <button onclick="deleteStudent(this)">Delete</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>12324</td>
+                    <td>franklyn Bench Umpara</td>
+                    <td>BSN</td>
+                    <td>18</td>
+                    <td>umparafb@sic.edu.ph</td>
+                    <td>A</td>
+                    <td>
+                        <button onclick="editStudent(this)">Edit</button>
+                        <button onclick="deleteStudent(this)">Delete</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>2131312</td>
+                    <td>Lester Dave Jocutan</td>
+                    <td>BSIT</td>
+                    <td>19</td>
+                    <td>jocutanld@sic.edu.ph</td>
+                    <td>A</td>
+                    <td>
+                        <button onclick="editStudent(this)">Edit</button>
+                        <button onclick="deleteStudent(this)">Delete</button>
+                    </td>
+
+                    <tr>
+                    <td>21313</td>
+                    <td>Jemiree Matanog</td>
+                    <td>BSIT</td>
+                    <td>19</td>
+                    <td>matanogj@sic.edu.ph</td>
+                    <td>A</td>
+                    <td>
+                        <button onclick="editStudent(this)">Edit</button>
+                        <button onclick="deleteStudent(this)">Delete</button>
+                    </td>
+
+                    <tr>
+                    <td>53233</td>
+                    <td>Roque Salcedo</td>
+                    <td>BSIT</td>
+                    <td>19</td>
+                    <td>salcedor@sic.edu.ph</td>
+                    <td>A</td>
+                    <td>
+                        <button onclick="editStudent(this)">Edit</button>
+                        <button onclick="deleteStudent(this)">Delete</button>
+                    </td>
+
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- Pagination -->
+        <div class="pagination">
+            <button onclick="prevPage()">Prev</button>
+            <button onclick="nextPage()">Next</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
